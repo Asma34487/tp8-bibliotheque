@@ -1,0 +1,12 @@
+# Secrets et paramètres locaux
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dépendances et fichiers générés
+**/vendor/
+**/node_modules/
+**/storage/logs/*.log
+**/bootstrap/cache/*.php
+.DS_Store
+Thumbs.db
