@@ -1,0 +1,16 @@
+body {
+  font-family: system-ui, sans-serif;
+}
+
+header {
+  border-bottom: 1px solid #dee2e6;
+  padding-bottom: 1rem;
+}
+
+.card {
+  border: 0;
+}
+
+td, th {
+  vertical-align: middle;
+}
