@@ -14,3 +14,4 @@ Route::get('/bonjour', function () {
 });
 
 require __DIR__ . '/api/produits.php';
+require __DIR__ . '/api/livres.php';
